@@ -16,8 +16,8 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 // the site chrome on its own routes, so without them the docs are a dead end.
 function docsSidebar() {
   const siteLinks = [
-    { label: '← Overview', link: '/justwrite-website/' },
-    { label: '← Features', link: '/justwrite-website/features/' },
+    { label: '← Overview', link: '/just-write-website/' },
+    { label: '← Features', link: '/just-write-website/features/' },
   ];
   try {
     const toc = JSON.parse(readFileSync(resolve(ROOT, 'src/data/docs-toc.json'), 'utf8'));
@@ -52,7 +52,7 @@ export default defineConfig({
   // Update `site` to your final URL. If you deploy under a custom domain,
   // remove `base`. If you deploy at github.io/<repo>/, set base accordingly.
   site: 'https://delebash.github.io',
-  base: '/justwrite-website',
+  base: '/just-write-website',
   integrations: [
     starlight({
       title: 'JustWrite',

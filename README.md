@@ -1,4 +1,4 @@
-# justwrite-website
+# just-write-website
 
 Landing site for **JustWrite** — a desktop writing app for novelists.
 
