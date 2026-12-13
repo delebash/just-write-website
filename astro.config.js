@@ -56,6 +56,8 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'JustWrite',
+      logo: { src: './src/assets/mark.svg' },
+      favicon: '/favicon.svg',
       description: 'JustWrite user documentation.',
       // Docs live under /docs/ so the marketing pages keep the site root:
       // Starlight serves whatever sync-docs writes into src/content/docs/docs/.

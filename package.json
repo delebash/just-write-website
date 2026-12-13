@@ -1,5 +1,5 @@
 {
-  "name": "justwrite-website",
+  "name": "just-write-website",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -24,8 +24,7 @@
     "playwright": "^1.65.0"
   },
   "justSite": {
-    "appRepo": "delebash/justwrite-app",
-    "appDir": "../justwrite-app",
+    "appRepo": "delebash/just-write",
     "siteRepo": "delebash/justwrite-website"
   }
 }

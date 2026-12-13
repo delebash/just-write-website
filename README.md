@@ -38,7 +38,7 @@ Output lands in `dist/`.
      `CNAME` file to `public/`.
 4. Run `npm run deploy` (or **Run workflow** on the Actions page) — the workflow in
    `.github/workflows/deploy.yml` builds and publishes. It runs only when asked: never on a push or
-   from justwrite-app's release, which only attaches the `docs.tar.gz` the build takes.
+   from JustWrite's release, which only attaches the `docs.tar.gz` the build takes.
 
 ## Structure
 
